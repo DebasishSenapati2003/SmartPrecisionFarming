@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Prediction System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌾 Agricultural Prediction Automation</h1>
+        <form id="predictForm">
+            <div class="form-grid">
+                <input type="number" step="any" name="Nitrogen" placeholder="Nitrogen" required>
+                <input type="number" step="any" name="Phosphorus" placeholder="Phosphorus" required>
+                <input type="number" step="any" name="Potassium" placeholder="Potassium" required>
+                <input type="number" step="any" name="pH" placeholder="pH Level" required>
+                <input type="number" step="any" name="Rainfall" placeholder="Rainfall (mm)" required>
+                <input type="number" step="any" name="Temperature" placeholder="Temperature (°C)" required>
+
+                <select name="Soil_Color" id="soil_color" required>
+                    <option disabled selected>Select Soil Color</option>
+                    <option value="Red">Red</option>
+                    <option value="Black">Black</option>
+                    <option value="Brown">Brown</option>
+                    <option value="Yellow">Yellow</option>
+                </select>
+
+                <!-- Soil Type -->
+                <select name="Soil_Type_le" required>
+                    <option disabled selected>Select Soil Type</option>
+                    <option value="1">Dry</option>
+                    <option value="2">Humid</option>
+                    <option value="3">Wet</option>
+                </select>
+
+                <!-- Weather Condition -->
+                <select name="Weather_Condition_le" required>
+                    <option disabled selected>Select Weather Condition</option>
+                    <option value="1">Normal</option>
+                    <option value="2">Sunny</option>
+                    <option value="3">Windy</option>
+                    <option value="4">Rainy</option>
+                </select>
+
+                <!-- Region -->
+                <select name="Region_le" required>
+                    <option disabled selected>Select Region</option>
+                    <option value="1">Desert</option>
+                    <option value="2">Semi Arid</option>
+                    <option value="3">Semi Humid</option>
+                    <option value="4">Humid</option>
+                </select>
+
+                <!-- Season -->
+                <select name="Season_le" required>
+                    <option disabled selected>Select Season</option>
+                    <option value="1">Whole Year</option>
+                    <option value="2">Kharif</option>
+                    <option value="3">Rabi</option>
+                    <option value="4">Autumn</option>
+                    <option value="5">Summer</option>
+                    <option value="6">Winter</option>
+                </select>
+
+                <!-- State -->
+                <select name="State_le" required>
+                    <option disabled selected>Select State</option>
+                    <option value="1">Andaman and Nicobar</option>
+                    <option value="2">Andhra Pradesh</option>
+                    <option value="3">Arunachal Pradesh</option>
+                    <option value="4">Assam</option>
+                    <option value="5">Bihar</option>
+                    <option value="6">Chandigarh</option>
+                    <option value="7">Chhattisgarh</option>
+                    <option value="8">Delhi</option>
+                    <option value="9">Goa</option>
+                    <option value="10">Gujarat</option>
+                    <option value="11">Haryana</option>
+                    <option value="12">Himachal Pradesh</option>
+                    <option value="13">Jammu and Kashmir</option>
+                    <option value="14">Jharkhand</option>
+                    <option value="15">Karnataka</option>
+                    <option value="16">Kerala</option>
+                    <option value="17">Madhya Pradesh</option>
+                    <option value="18">Maharashtra</option>
+                    <option value="19">Manipur</option>
+                    <option value="20">Meghalaya</option>
+                    <option value="21">Mizoram</option>
+                    <option value="22">Nagaland</option>
+                    <option value="23">Odisha</option>
+                    <option value="24">Puducherry</option>
+                    <option value="25">Punjab</option>
+                    <option value="26">Rajasthan</option>
+                    <option value="27">Sikkim</option>
+                    <option value="28">Tamil Nadu</option>
+                    <option value="29">Telangana</option>
+                    <option value="30">Tripura</option>
+                    <option value="31">Uttar Pradesh</option>
+                    <option value="32">Uttarakhand</option>
+                    <option value="33">West Bengal</option>
+                    <option value="34">DNH and DD</option>
+                </select>
+
+                <!-- Month -->
+                <select name="Month_le" required>
+                    <option disabled selected>Select Month</option>
+                    <option value="1">Jan</option>
+                    <option value="2">Feb</option>
+                    <option value="3">Mar</option>
+                    <option value="4">Apr</option>
+                    <option value="5">May</option>
+                    <option value="6">Jun</option>
+                    <option value="7">Jul</option>
+                    <option value="8">Aug</option>
+                    <option value="9">Sep</option>
+                    <option value="10">Oct</option>
+                    <option value="11">Nov</option>
+                    <option value="12">Dec</option>
+                </select>
+
+                <input type="number" step="any" name="Area" placeholder="Area (ha)" required>
+                <input type="number" name="Crop_Year" placeholder="Crop Year" required>
+                <input type="number" name="Seed_Cost" placeholder="Seed Cost (₹)" required>
+                <input type="number" name="Fertilizer_Cost" placeholder="Fertilizer Cost (₹)" required>
+            </div>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <div id="result-box" class="hidden"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
